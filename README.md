@@ -53,7 +53,7 @@ npm install
 ## Running the Project
 
 ```bash
-npm start
+npm run dev
 ```
 
 ## Technologies Used
