@@ -1,16 +1,75 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Redux Toolkit Tutorial - React Project
 
-Currently, two official plugins are available:
+A comprehensive tutorial project demonstrating Redux Toolkit for state management in React applications using JavaScript.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Project Overview
 
-## React Compiler
+This project showcases fundamental Redux Toolkit patterns and best practices:
+- **Counter Management**: Simple state updates with synchronous actions
+- **API Call Handling**: Asynchronous operations with `createAsyncThunk`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Structure
 
-## Expanding the ESLint configuration
+```
+redux-toolkit-dev/
+├── src/
+│   ├── slices/              # Redux Toolkit slices
+│   │   ├── counterSlice.js  # Counter state & reducers
+│   │   └── apiSlice.js      # API calls with async thunks
+│   ├── store/               # Redux store configuration
+│   │   └── store.js
+│   ├── App.jsx              # Main App component
+│   ├── App.css
+│   └── index.js
+├── public/
+├── README.md
+└── package.json
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Key Features
+
+### Slices (`/slices`)
+Redux Toolkit slices that encapsulate state, reducers, and actions:
+- **counterSlice.js**: Increment/decrement counter operations
+- **apiSlice.js**: Async API operations using `createAsyncThunk`
+
+### Store (`/store`)
+Centralized Redux store configuration:
+- Combines all slices into one store
+- Middleware automatically configured for async thunks
+
+### App Component
+Main React component integrating Redux with hooks:
+- `useSelector` for accessing state
+- `useDispatch` for dispatching actions
+
+## Installation
+
+```bash
+npm install
+```
+
+## Running the Project
+
+```bash
+npm start
+```
+
+## Technologies Used
+
+- **React** - UI Library
+- **Redux Toolkit** - State Management
+- **JavaScript (ES6+)** - Programming Language
+
+## What You'll Learn
+
+✅ Creating slices with Redux Toolkit  
+✅ Managing synchronous state (Counter)  
+✅ Handling async API calls with thunks  
+✅ Using Redux hooks in React components  
+
+---
+
+**Last Updated**: March 30, 2026
+````
